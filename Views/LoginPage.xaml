@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui" 
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:viewModels="clr-namespace:projectfinal.ViewModels"
+     xmlns:helpers="clr-namespace:projectfinal.Helpers"
+    x:Class="projectfinal.Views.LoginPage"
+    Title="Inicio de Sesión">
+    <!--<ContentPage.BindingContext>
+        <viewModels:LoginViewModel/>
+    </ContentPage.BindingContext>-->
+
+
+    <StackLayout x:Name="LoginContainer" Padding="30" Spacing="20" VerticalOptions="Center">
+        <Entry x:Name="usernameEntry" Placeholder="Usuario" Text="{Binding Username}" />
+        <Entry x:Name="passwordEntry" Placeholder="Contraseña" IsPassword="True" Text="{Binding Password}" />
+        <Button Text="Registrarse" Command="{Binding RegisterCommand}" />
+        <!-- Botón extra para limpiar los campos -->
+        <Button Text="Limpiar" Command="{Binding ClearCommand}" />
+        <!-- Si usas un botón animado, este vendrá de tu control personalizado -->
+        <helpers:AnimatedButton Text="Iniciar Sesión" Command="{Binding LoginCommand}" />
+       
+       
+    </StackLayout>
+    
+    
+    
+</ContentPage>

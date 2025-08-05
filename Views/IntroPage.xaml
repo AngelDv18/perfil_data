@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui" 
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:viewModels="clr-namespace:projectfinal.ViewModels"
+    x:Class="projectfinal.Views.IntroPage"
+    Title="Inicio">
+    <ContentPage.BindingContext>
+        <viewModels:IntroViewModel/>
+    </ContentPage.BindingContext>
+
+
+    <StackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <!-- Logo de la aplicación -->
+        <Image Source="logo.png" Aspect="AspectFit" HeightRequest="100" HorizontalOptions="Center" />
+
+
+        <Label x:Name="welcomeLabel" Text="Bienvenido(a) a FinalProject" FontSize="26" HorizontalOptions="Center" Opacity="0" TextColor="Black" />
+        <Button Text="Continuar" Command="{Binding ContinueCommand}" />
+    </StackLayout>
+
+
+</ContentPage>

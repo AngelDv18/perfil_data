@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui" 
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:viewModels="clr-namespace:projectfinal.ViewModels"
+    xmlns:helpers="clr-namespace:projectfinal.Helpers"
+    x:Class="projectfinal.Views.UserListPage"
+    Title="Usuarios Registrados">
+    <!--<ContentPage.BindingContext>
+        <viewModels:UserListViewModel/>
+    </ContentPage.BindingContext>-->
+    <Grid Padding="30">
+        <!-- Definimos tres filas: encabezado (Auto), contenido (*) y botón (Auto) -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Encabezado -->
+        <Label 
+       Grid.Row="0"
+       Text="Lista de Usuarios Registrados" 
+       FontSize="24" 
+       HorizontalOptions="Center"  />
+
+        <!-- Contenido: Colección de usuarios -->
+        <CollectionView 
+       Grid.Row="1"
+       ItemsSource="{Binding Users}"
+       Margin="0,10,0,10">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="10">
+                        <Label Text="{Binding FullName, StringFormat='Nombre Completo: {0}'}" FontSize="18"  />
+                        <Label Text="{Binding Username, StringFormat='Usuario: {0}'}" FontSize="16"  />
+                        <Label Text="{Binding Password, StringFormat='Contraseña: {0}'}" FontSize="16"  />
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Botón de Cerrar Sesión en la parte inferior -->
+        <Button 
+      Grid.Row="2"
+      Text="Cerrar Sesión" 
+      Command="{Binding LogoutCommand}" 
+      HorizontalOptions="Center" />
+    </Grid>
+</ContentPage>

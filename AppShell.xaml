@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="projectfinal.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:projectfinal"
+    xmlns:views="clr-namespace:projectfinal.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="projectfinal">
+
+    <!-- Cada ShellContent define una pantalla mediante un DataTemplate -->
+    <!-- Cada ShellContent define una pantalla mediante un DataTemplate -->
+    <ShellContent Route="intro" ContentTemplate="{DataTemplate views:IntroPage}" />
+    <ShellContent Route="login" ContentTemplate="{DataTemplate views:LoginPage}" />
+    <ShellContent Route="userlist" ContentTemplate="{DataTemplate views:UserListPage}" />
+    <ShellContent Route="registration" ContentTemplate="{DataTemplate views:RegistrationPage}" />
+    <ShellContent Route="profile" ContentTemplate="{DataTemplate views:ProfileReviewPage}" />
+</Shell>

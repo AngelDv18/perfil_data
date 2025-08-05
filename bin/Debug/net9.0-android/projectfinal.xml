@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>projectfinal</name>
+    </assembly>
+    <members>
+        <member name="M:projectfinal.Helpers.AnimationExtensions.Shake(Microsoft.Maui.Controls.VisualElement,System.UInt32,System.Int32,System.Double)">
+            <summary>
+            Ejecuta una animación de "shake" sobre un elemento visual.
+            </summary>
+            <param name="element">El elemento a animar.</param>
+            <param name="duration">Duración base en milisegundos.</param>
+            <param name="shakeCount">Número de sacudidas.</param>
+            <param name="translation">Cuánto se desliza el elemento.</param>
+        </member>
+        <member name="T:projectfinal1.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>
